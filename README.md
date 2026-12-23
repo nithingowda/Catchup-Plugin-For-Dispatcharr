@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/logo.png" alt="Catch-up for Dispatcharr logo" width="128">
+  <img src="https://github.com/nithingowda/catchup_for_dispatcharr/blob/main/logo.png" alt="Catch-up for Dispatcharr logo" width="128">
 </p>
 
 # Catch-up for Dispatcharr
@@ -9,9 +9,7 @@ A [Dispatcharr](https://github.com/Dispatcharr/Dispatcharr) plugin that adds cat
 Dispatcharr supports catch-up for Xtream providers, but not in its `/output/m3u` link. For M3U providers, it saves the catch-up tags but doesn't use them. This plugin fills both gaps.
 
 > Catch-up plays recordings stored by your provider. This plugin doesn't record anything, so channels without provider recordings can't get catch-up.
-
-![Plugin page](images/plugin-page.png)
-
+ 
 ## Features
 
 - Adds catch-up to `/output/m3u`, `get.php` and the XC login.
