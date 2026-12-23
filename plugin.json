@@ -1,0 +1,41 @@
+{
+  "manifest_version": 1,
+  "name": "Catch-up for Dispatcharr",
+  "version": "1.1.0",
+  "description": "Adds catch-up to Dispatcharr's M3U links and Xtream (XC) login for every channel whose provider has recordings, and keeps details such as the channel's language in the M3U links.",
+  "author": "Nithin Gowda",
+  "fields": [
+    {
+      "id": "about",
+      "label": "How to use",
+      "type": "info",
+      "description": "Keep using your normal Dispatcharr links and XC login. Channels without DRM need no changes, and live TV keeps its Stream Profile. For DRM (.mpd) channels, put the DRM stream first and set the Stream Profile to Redirect. They get catch-up in the M3U links only, because an XC login cannot send DRM keys to a player."
+    }
+  ],
+  "actions": [
+    {
+      "id": "run_hook",
+      "label": "Run",
+      "description": "Starts adding catch-up to your M3U links and XC login.",
+      "button_label": "Run",
+      "button_variant": "filled",
+      "button_color": "green"
+    },
+    {
+      "id": "stop_hook",
+      "label": "Stop",
+      "description": "Stops adding catch-up, so players get Dispatcharr's normal output. Stays stopped until you press Run, even after a restart.",
+      "button_label": "Stop",
+      "button_variant": "filled",
+      "button_color": "red"
+    },
+    {
+      "id": "check_channels",
+      "label": "Check channels (optional)",
+      "description": "Updates the messages on this page after you change channels or guide settings. Players get those changes without it.",
+      "button_label": "Check channels",
+      "button_variant": "outline",
+      "button_color": "blue"
+    }
+  ]
+}
